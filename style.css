@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{ 
+    background-color: hsl(258,45%,9%);
+    color: hsl(0, 0%, 95%);
+        font-family: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+}
+.container{
+    /* background-color: red; */
+    width: 97%;
+    position: relative;
+    left: 1.7%;
+    /* height: 250rem; */
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 1rem;
+    /* left: 30px; */
+
+}
+.logo-container img{
+    height: 4rem;
+    cursor: pointer;
+
+}
+.nav-icon-container{
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    gap: 0.2rem;
+}
+.nav-icon{
+    display: flex;
+}
+.nav-icon li{
+    list-style: none;
+    font-size: 1.3rem;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+.main-image{
+    position: relative;
+    top: 3.5rem;
+    background: url(/assests/hogwarts_express.64b977d5.jpg);
+    background-size: cover;
+    height: 36.5rem;
+    border: 2px solid purple;
+    border-radius: 0.5rem;
+    /* cursor: pointer; */
+    /* display: block; */
+    /* opacity: 0.8;     */
+    /* color: whitesmoke; */
+
+}
+.main-image ul{
+    display: none;
+    position: absolute;
+    right: 1.3rem;
+    background-color: hsl(258, 34%, 23%);
+    border-radius:0.5rem ;
+    top: -2.5rem;
+    padding: 0.7rem 0 1rem 0;
+}
+.main-image ul li{
+    list-style: none;
+    padding: 0.3rem 0.4rem 0.3rem 0.2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+.main-text{
+    position: absolute;
+    top: 39%;
+    left: 31%;
+}
+.main-text h1{
+    position: relative;
+    font-size: 4rem;
+    left: 26%;
+}
+.main-text h2{
+    font-weight: 400;
+}
+
+.cards-container{
+    position: relative;
+    top: 5rem;
+    left: 8.4rem;
+    width: 85%;
+    /* height: 70%; */
+    /* border: 2px solid white; */
+    display: flex;
+    /* flex-wrap: wrap; */
+
+    /* gap: 1.5rem; */
+    /* justify-content: space-between; */
+    overflow:hidden;
+}
+.card{
+    border: 2px solid white;
+    margin: 0.5rem;
+    padding: 1rem 1rem 1.3rem 1rem;
+    border-radius: 0.5rem;
+    height: 35rem;
+    width: 30rem;
+    
+}
+.card-title h1{
+    /* display: block; */
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+.card-para p{
+    font-size: 1.2rem;
+    padding: 0.5rem;
+}
+.buttons-container{
+    position: relative;
+    top: 7rem;
+    width:84%;
+    left: 8.7rem;
+    height: 9rem;
+    border: 2px solid white;
+    border-radius: 0.5rem;
+}
+.button-title h1{
+    position: absolute;
+    left: 28rem;
+    top: 1rem;
+}
+.buttons-container ul{
+    position: absolute;
+    left: 0.3rem;
+    top: 5rem;
+    display: flex;
+}
+.buttons-container ul li{
+    padding: 0.5rem 4.3rem 0.5rem 4.3rem;
+    margin-left: 1.5rem;
+    border-radius: 2rem;
+    background-color: purple;
+    color: white;
+    /* font-size: 2rem; */
+    font-weight: 640;
+    font-size: 1rem;
+    list-style: none;
+    cursor: pointer;
+    /* opacity: ; */
+}
+.footer{
+    position: relative;
+    top: 15rem;
+    display: flex;
+    width: 100%;
+    /* left: 10rem; */
+}
+.footer-card{
+    /* padding: 1rem 1rem 1rem 3rem; */
+    width:30rem ;
+    margin-left: 1rem;
+    /* border: 2px solid black; */
+    height: 15rem;
+    
+}
+.footer-card ul{
+    margin-top: 1rem;
+}
+.footer-card ul li{
+    list-style: none;
+    padding: 0.3rem 0 0.3rem 0;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.footer-card-heading h1{
+    padding: 1rem 0 0.5rem 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.line{
+    border: 2px solid purple;
+}
+.nav-ham{
+    margin-left: 1rem;
+    position: relative;
+}
+.nav-ham img{
+    height: 2.2rem;
+    cursor: pointer;
+    width: 2rem;
+}
+.nav-ham img:hover{
+    
+}
+
